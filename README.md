@@ -12,10 +12,10 @@ GTK3 is a mature, customizable graphical user interface toolkit available direct
 
 | Meta           | Description                                                                                     |    
 | -------------- | ----------------------------------------------------------------------------------------------- | 
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     
+| Architecture   | x86_64 |     
 | Repository     | base                                                                                            |     
 | Upstream       | https://www.gtk.org/                                                                            |     
-| License(s)     | LGPL-2.1-or-later                                                                               |     
+| License(s)     |                                                                           |     
 | Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     
 | Package Size   | 8.9 MB                                                                                          |     
 | Installed Sise | 53.2 MB                                                                                         |     
