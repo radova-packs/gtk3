@@ -6,22 +6,22 @@
 
 GTK3 is a mature, customizable graphical user interface toolkit available directly in Radova Linux. Built with C, Cairo, and Pango, it provides rich widgets, CSS-based theming, accessibility features, multi-language bindings, and native Wayland and X11 backends for applications and desktop environments like Xfce, Cinnamon, MATE, and GIMP.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/gtk3 )
 
 # Metadata
 
-| Meta           | Description                                                                                     |     |
-| -------------- | ----------------------------------------------------------------------------------------------- | --- |
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     |
-| Repository     | base                                                                                            |     |
-| Upstream       | https://www.gtk.org/                                                                            |     |
-| License(s)     | LGPL-2.1-or-later                                                                               |     |
-| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     |
-| Package Size   | 8.9 MB                                                                                          |     |
-| Installed Sise | 53.2 MB                                                                                         |     |
-| Last Buid      |                                                                                                 |     |
-| Signature Date |                                                                                                 |     |
-| Last Updated   |                                                                                                 |     |
+| Meta           | Description                                                                                     |    
+| -------------- | ----------------------------------------------------------------------------------------------- | 
+| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     
+| Repository     | base                                                                                            |     
+| Upstream       | https://www.gtk.org/                                                                            |     
+| License(s)     | LGPL-2.1-or-later                                                                               |     
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     
+| Package Size   | 8.9 MB                                                                                          |     
+| Installed Sise | 53.2 MB                                                                                         |     
+| Last Buid      |                                                                                                 |     
+| Signature Date |                                                                                                 |     
+| Last Updated   |                                                                                                 |     
  
 | Dependencies          | Make Dependencies     | Optional Dependencies | Check Dependencies | Required By                  |
 | --------------------- | --------------------- | --------------------- | ------------------ | ---------------------------- |
