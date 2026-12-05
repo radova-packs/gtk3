@@ -1,41 +1,745 @@
-# Package name
+# Gtk3
 
-**Package Lead**
+**A free and open-source cross-platform widget toolkitGObject-based multi-platform GUI toolkit**
 
 ![Project Screenshot](assets/image/readme.webp)
 
-Package description
+GTK3 is a mature, customizable graphical user interface toolkit available directly in Radova Linux. Built with C, Cairo, and Pango, it provides rich widgets, CSS-based theming, accessibility features, multi-language bindings, and native Wayland and X11 backends for applications and desktop environments like Xfce, Cinnamon, MATE, and GIMP.
 
 [!See Documentation]( https://packer.radova/package-name )
 
 # Metadata
 
-| Meta              | Description   |
-|-------------------|---------------|
-| Architecture      |               |   
-| Repository        |               |
-| Upstream          |               |   
-| License(s)        |               |   
-| Maintainers       |               |   
-| Package Size      |               |   
-| Installed Sise    |               |   
-| Last Buid         |               |   
-| Signature Date    |               |   
-| Last Updated      |               |   
+| Meta           | Description                                                                                     |     |
+| -------------- | ----------------------------------------------------------------------------------------------- | --- |
+| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     |
+| Repository     | base                                                                                            |     |
+| Upstream       | https://www.gtk.org/                                                                            |     |
+| License(s)     | LGPL-2.1-or-later                                                                               |     |
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar                                                             |     |
+| Package Size   | 8.9 MB                                                                                          |     |
+| Installed Sise | 53.2 MB                                                                                         |     |
+| Last Buid      |                                                                                                 |     |
+| Signature Date |                                                                                                 |     |
+| Last Updated   |                                                                                                 |     |
  
+| Dependencies          | Make Dependencies     | Optional Dependencies | Check Dependencies | Required By                  |
+| --------------------- | --------------------- | --------------------- | ------------------ | ---------------------------- |
+| adwaita-fonts         | git                   | evince                |                    | abiword                      |
+| adwaita-icon-theme    | glib2-devel           | papers                |                    | accerciser                   |
+| at-spi2-core          | gobject-introspection |                       |                    | activity-log-manager         |
+| cairo                 | gtk-doc               |                       |                    | aegisub                      |
+| dconf                 | hicolor-icon-theme    |                       |                    | aisleriot                    |
+| desktop-file-utils    | meson                 |                       |                    | alacarte                     |
+| fontconfig            | sassc                 |                       |                    | allegro                      |
+| fribidi               | wayland-protocols     |                       |                    | almanah                      |
+| gdk-pixbuf2           |                       |                       |                    | amule                        |
+| glib2                 |                       |                       |                    | appmenu-gtk-module           |
+| glibc                 |                       |                       |                    | appstream-glib               |
+| gtk-update-icon-cache |                       |                       |                    | arandr                       |
+| harfbuzz              |                       |                       |                    | ares-emu                     |
+| iso-codes             |                       |                       |                    | ario                         |
+| libcloudproviders     |                       |                       |                    | atomix                       |
+| libcolord             |                       |                       |                    | atril                        |
+| libcups               |                       |                       |                    | audacious                    |
+| libegl                |                       |                       |                    | audacious-plugins            |
+| libepoxy              |                       |                       |                    | audacity                     |
+| libgl                 |                       |                       |                    | avahi-gtk                    |
+| librsvg               |                       |                       |                    | ayatana-ido                  |
+| libx11                |                       |                       |                    | azote                        |
+| libxcomposite         |                       |                       |                    | balsa                        |
+| libxcursor            |                       |                       |                    | bamf                         |
+| libxdamage            |                       |                       |                    | biometric-authentication     |
+| libxext               |                       |                       |                    | birdfont                     |
+| libxfixes             |                       |                       |                    | bleachbit                    |
+| libxi                 |                       |                       |                    | bluefish                     |
+| libxinerama           |                       |                       |                    | blueman                      |
+| libxkbcommon          |                       |                       |                    | boinc                        |
+| libxrandr             |                       |                       |                    | bookworm                     |
+| libxrender            |                       |                       |                    | brasero                      |
+| pango                 |                       |                       |                    | budgie-control-center        |
+| shared-mime-info      |                       |                       |                    | budgie-desktop               |
+| tinysparql            |                       |                       |                    | budgie-desktop-view          |
+| wayland               |                       |                       |                    | budgie-extras                |
+| zlib                  |                       |                       |                    | budgie-session               |
+|                       |                       |                       |                    | bulky                        |
+|                       |                       |                       |                    | cairo-dock                   |
+|                       |                       |                       |                    | cairo-dock-plug-ins          |
+|                       |                       |                       |                    | caja                         |
+|                       |                       |                       |                    | caja-actions                 |
+|                       |                       |                       |                    | caja-audio-video-properties  |
+|                       |                       |                       |                    | caja-image-converter         |
+|                       |                       |                       |                    | caja-open-terminal           |
+|                       |                       |                       |                    | caja-sendto                  |
+|                       |                       |                       |                    | caja-share                   |
+|                       |                       |                       |                    | catfish                      |
+|                       |                       |                       |                    | cbatticon                    |
+|                       |                       |                       |                    | ccsm                         |
+|                       |                       |                       |                    | cherrytree                   |
+|                       |                       |                       |                    | chromium                     |
+|                       |                       |                       |                    | ciano                        |
+|                       |                       |                       |                    | cinnamon                     |
+|                       |                       |                       |                    | cinnamon-control-center      |
+|                       |                       |                       |                    | cinnamon-desktop             |
+|                       |                       |                       |                    | cinnamon-screensaver         |
+|                       |                       |                       |                    | cinnamon-session             |
+|                       |                       |                       |                    | cinnamon-settings-daemon     |
+|                       |                       |                       |                    | cinny-desktop                |
+|                       |                       |                       |                    | clamui                       |
+|                       |                       |                       |                    | claws-mail                   |
+|                       |                       |                       |                    | clockenstein                 |
+|                       |                       |                       |                    | codeblocks                   |
+|                       |                       |                       |                    | colord-gtk                   |
+|                       |                       |                       |                    | compiz-core                  |
+|                       |                       |                       |                    | conky-manager2               |
+|                       |                       |                       |                    | dbeaver                      |
+|                       |                       |                       |                    | dconf-editor                 |
+|                       |                       |                       |                    | deepin-api                   |
+|                       |                       |                       |                    | deepin-appearance            |
+|                       |                       |                       |                    | deepin-daemon                |
+|                       |                       |                       |                    | deepin-pw-check              |
+|                       |                       |                       |                    | deluge-gtk                   |
+|                       |                       |                       |                    | desmume                      |
+|                       |                       |                       |                    | devede                       |
+|                       |                       |                       |                    | discord                      |
+|                       |                       |                       |                    | dopewars                     |
+|                       |                       |                       |                    | drawing                      |
+|                       |                       |                       |                    | drminfo                      |
+|                       |                       |                       |                    | dwarffortress                |
+|                       |                       |                       |                    | easytag                      |
+|                       |                       |                       |                    | electron39                   |
+|                       |                       |                       |                    | electron40                   |
+|                       |                       |                       |                    | electron41                   |
+|                       |                       |                       |                    | electron42                   |
+|                       |                       |                       |                    | electron43                   |
+|                       |                       |                       |                    | electron44                   |
+|                       |                       |                       |                    | elektroid                    |
+|                       |                       |                       |                    | emacs                        |
+|                       |                       |                       |                    | emacs-wayland                |
+|                       |                       |                       |                    | emby-theater                 |
+|                       |                       |                       |                    | emerald                      |
+|                       |                       |                       |                    | engrampa                     |
+|                       |                       |                       |                    | enter-tex                    |
+|                       |                       |                       |                    | eog                          |
+|                       |                       |                       |                    | eolie                        |
+|                       |                       |                       |                    | eom                          |
+|                       |                       |                       |                    | etherape                     |
+|                       |                       |                       |                    | ettercap-gtk                 |
+|                       |                       |                       |                    | evince                       |
+|                       |                       |                       |                    | evolution                    |
+|                       |                       |                       |                    | evolution-bogofilter         |
+|                       |                       |                       |                    | evolution-data-server        |
+|                       |                       |                       |                    | evolution-ews                |
+|                       |                       |                       |                    | evolution-spamassassin       |
+|                       |                       |                       |                    | filezilla                    |
+|                       |                       |                       |                    | firefox                      |
+|                       |                       |                       |                    | firefox-developer-edition    |
+|                       |                       |                       |                    | firewall-config              |
+|                       |                       |                       |                    | five-or-more                 |
+|                       |                       |                       |                    | flips                        |
+|                       |                       |                       |                    | flowblade                    |
+|                       |                       |                       |                    | fontforge                    |
+|                       |                       |                       |                    | four-in-a-row                |
+|                       |                       |                       |                    | freeciv-gtk3                 |
+|                       |                       |                       |                    | frogr                        |
+|                       |                       |                       |                    | fsearch                      |
+|                       |                       |                       |                    | galculator                   |
+|                       |                       |                       |                    | gambas3-gb-gtk3              |
+|                       |                       |                       |                    | gameconqueror                |
+|                       |                       |                       |                    | gcdmaster                    |
+|                       |                       |                       |                    | gcin                         |
+|                       |                       |                       |                    | gcolor3                      |
+|                       |                       |                       |                    | gcr                          |
+|                       |                       |                       |                    | geany                        |
+|                       |                       |                       |                    | geary                        |
+|                       |                       |                       |                    | gedit                        |
+|                       |                       |                       |                    | genius                       |
+|                       |                       |                       |                    | gigedit                      |
+|                       |                       |                       |                    | giggle                       |
+|                       |                       |                       |                    | gigolo                       |
+|                       |                       |                       |                    | gimp                         |
+|                       |                       |                       |                    | gitg                         |
+|                       |                       |                       |                    | glabels                      |
+|                       |                       |                       |                    | glade                        |
+|                       |                       |                       |                    | globalprotect-openconnect    |
+|                       |                       |                       |                    | gloobus-preview              |
+|                       |                       |                       |                    | gmtk                         |
+|                       |                       |                       |                    | gmtp                         |
+|                       |                       |                       |                    | gnac                         |
+|                       |                       |                       |                    | gnome-appfolders-manager     |
+|                       |                       |                       |                    | gnome-applets                |
+|                       |                       |                       |                    | gnome-boxes                  |
+|                       |                       |                       |                    | gnome-color-manager          |
+|                       |                       |                       |                    | gnome-connections            |
+|                       |                       |                       |                    | gnome-desktop                |
+|                       |                       |                       |                    | gnome-dictionary             |
+|                       |                       |                       |                    | gnome-disk-utility           |
+|                       |                       |                       |                    | gnome-flashback              |
+|                       |                       |                       |                    | gnome-games                  |
+|                       |                       |                       |                    | gnome-klotski                |
+|                       |                       |                       |                    | gnome-mplayer                |
+|                       |                       |                       |                    | gnome-multi-writer           |
+|                       |                       |                       |                    | gnome-nettool                |
+|                       |                       |                       |                    | gnome-notes                  |
+|                       |                       |                       |                    | gnome-packagekit             |
+|                       |                       |                       |                    | gnome-panel                  |
+|                       |                       |                       |                    | gnome-photos                 |
+|                       |                       |                       |                    | gnome-pie                    |
+|                       |                       |                       |                    | gnome-recipes                |
+|                       |                       |                       |                    | gnome-screenshot             |
+|                       |                       |                       |                    | gnome-taquin                 |
+|                       |                       |                       |                    | gnome-terminal               |
+|                       |                       |                       |                    | gnome-tetravex               |
+|                       |                       |                       |                    | gnubiff                      |
+|                       |                       |                       |                    | gnucash                      |
+|                       |                       |                       |                    | gnumeric                     |
+|                       |                       |                       |                    | gnuplot                      |
+|                       |                       |                       |                    | gnuradio-companion           |
+|                       |                       |                       |                    | gobby                        |
+|                       |                       |                       |                    | goffice                      |
+|                       |                       |                       |                    | goobox                       |
+|                       |                       |                       |                    | goocanvas                    |
+|                       |                       |                       |                    | goxel                        |
+|                       |                       |                       |                    | gparted                      |
+|                       |                       |                       |                    | gpick                        |
+|                       |                       |                       |                    | gpicview                     |
+|                       |                       |                       |                    | gpodder                      |
+|                       |                       |                       |                    | gpscorrelate                 |
+|                       |                       |                       |                    | gramps                       |
+|                       |                       |                       |                    | granite                      |
+|                       |                       |                       |                    | greetd-gtkgreet              |
+|                       |                       |                       |                    | griffith                     |
+|                       |                       |                       |                    | grsync                       |
+|                       |                       |                       |                    | gsimplecal                   |
+|                       |                       |                       |                    | gspell                       |
+|                       |                       |                       |                    | gst-devtools                 |
+|                       |                       |                       |                    | gst-plugin-gtk               |
+|                       |                       |                       |                    | gtk-layer-shell              |
+|                       |                       |                       |                    | gtk-session-lock             |
+|                       |                       |                       |                    | gtk-sharp-3                  |
+|                       |                       |                       |                    | gtk-vnc                      |
+|                       |                       |                       |                    | gtk2-compat                  |
+|                       |                       |                       |                    | gtk3-demos                   |
+|                       |                       |                       |                    | gtkdatabox                   |
+|                       |                       |                       |                    | gtklock                      |
+|                       |                       |                       |                    | gtklock-playerctl-module     |
+|                       |                       |                       |                    | gtklock-powerbar-module      |
+|                       |                       |                       |                    | gtklock-userinfo-module      |
+|                       |                       |                       |                    | gtkmm3                       |
+|                       |                       |                       |                    | gtksourceview3               |
+|                       |                       |                       |                    | gtksourceview4               |
+|                       |                       |                       |                    | gtkspell3                    |
+|                       |                       |                       |                    | gtkspellmm                   |
+|                       |                       |                       |                    | gtkwave                      |
+|                       |                       |                       |                    | guake                        |
+|                       |                       |                       |                    | gucharmap                    |
+|                       |                       |                       |                    | gufw                         |
+|                       |                       |                       |                    | guitarix                     |
+|                       |                       |                       |                    | gummi                        |
+|                       |                       |                       |                    | gupnp-tools                  |
+|                       |                       |                       |                    | guvcview                     |
+|                       |                       |                       |                    | gvim                         |
+|                       |                       |                       |                    | gwakeonlan                   |
+|                       |                       |                       |                    | gwenhywfar-gtk               |
+|                       |                       |                       |                    | gxkb                         |
+|                       |                       |                       |                    | hamster-time-tracker         |
+|                       |                       |                       |                    | hardinfo2                    |
+|                       |                       |                       |                    | haskell-dbus-menu            |
+|                       |                       |                       |                    | haskell-gi-gdk3              |
+|                       |                       |                       |                    | haskell-gi-gdk3x11           |
+|                       |                       |                       |                    | haskell-gi-gtk3              |
+|                       |                       |                       |                    | haskell-gtk-sni-tray         |
+|                       |                       |                       |                    | hitori                       |
+|                       |                       |                       |                    | homebank                     |
+|                       |                       |                       |                    | hypnotix                     |
+|                       |                       |                       |                    | ibus                         |
+|                       |                       |                       |                    | ibus-googlepinyin            |
+|                       |                       |                       |                    | ibus-sunpinyin               |
+|                       |                       |                       |                    | inkscape                     |
+|                       |                       |                       |                    | iptux                        |
+|                       |                       |                       |                    | jalv                         |
+|                       |                       |                       |                    | kicad                        |
+|                       |                       |                       |                    | klavaro                      |
+|                       |                       |                       |                    | klipperscreen                |
+|                       |                       |                       |                    | kondo-ui                     |
+|                       |                       |                       |                    | kupfer                       |
+|                       |                       |                       |                    | kylin-burner                 |
+|                       |                       |                       |                    | l3afpad                      |
+|                       |                       |                       |                    | lablgtk3                     |
+|                       |                       |                       |                    | lemonade-desktop             |
+|                       |                       |                       |                    | lib32-gtk3                   |
+|                       |                       |                       |                    | libappindicator              |
+|                       |                       |                       |                    | libayatana-appindicator      |
+|                       |                       |                       |                    | libayatana-indicator         |
+|                       |                       |                       |                    | libdazzle                    |
+|                       |                       |                       |                    | libdbusmenu-gtk3             |
+|                       |                       |                       |                    | libfm-gtk3                   |
+|                       |                       |                       |                    | libgedit-amtk                |
+|                       |                       |                       |                    | libgedit-gtksourceview       |
+|                       |                       |                       |                    | libgedit-tepl                |
+|                       |                       |                       |                    | libgnome-games-support       |
+|                       |                       |                       |                    | libgnomekbd                  |
+|                       |                       |                       |                    | libhandy                     |
+|                       |                       |                       |                    | libindicator                 |
+|                       |                       |                       |                    | libinfinity                  |
+|                       |                       |                       |                    | libkeybinder3                |
+|                       |                       |                       |                    | libkylin-nm-base             |
+|                       |                       |                       |                    | libkysdk-base                |
+|                       |                       |                       |                    | libkysdk-system              |
+|                       |                       |                       |                    | libmatekbd                   |
+|                       |                       |                       |                    | libmateweather               |
+|                       |                       |                       |                    | libnma                       |
+|                       |                       |                       |                    | libpeas                      |
+|                       |                       |                       |                    | libpeas-demos                |
+|                       |                       |                       |                    | libportal-gtk3               |
+|                       |                       |                       |                    | librewolf                    |
+|                       |                       |                       |                    | libwnck3                     |
+|                       |                       |                       |                    | libxfce4ui                   |
+|                       |                       |                       |                    | libxfce4windowing            |
+|                       |                       |                       |                    | liferea                      |
+|                       |                       |                       |                    | light-locker                 |
+|                       |                       |                       |                    | lightdm-gtk-greeter          |
+|                       |                       |                       |                    | lightdm-gtk-greeter-settings |
+|                       |                       |                       |                    | lightdm-slick-greeter        |
+|                       |                       |                       |                    | lollypop                     |
+|                       |                       |                       |                    | luakit                       |
+|                       |                       |                       |                    | lutris                       |
+|                       |                       |                       |                    | lxappearance                 |
+|                       |                       |                       |                    | lxappearance-obconf          |
+|                       |                       |                       |                    | lxdm                         |
+|                       |                       |                       |                    | lxhotkey                     |
+|                       |                       |                       |                    | lxinput                      |
+|                       |                       |                       |                    | lxlauncher                   |
+|                       |                       |                       |                    | lxmusic                      |
+|                       |                       |                       |                    | lxpanel                      |
+|                       |                       |                       |                    | lxrandr                      |
+|                       |                       |                       |                    | lxsession                    |
+|                       |                       |                       |                    | lxtask                       |
+|                       |                       |                       |                    | lxterminal                   |
+|                       |                       |                       |                    | mailnag                      |
+|                       |                       |                       |                    | marco                        |
+|                       |                       |                       |                    | marker                       |
+|                       |                       |                       |                    | mate-applet-dock             |
+|                       |                       |                       |                    | mate-applet-streamer         |
+|                       |                       |                       |                    | mate-applets                 |
+|                       |                       |                       |                    | mate-calc                    |
+|                       |                       |                       |                    | mate-control-center          |
+|                       |                       |                       |                    | mate-desktop                 |
+|                       |                       |                       |                    | mate-media                   |
+|                       |                       |                       |                    | mate-netbook                 |
+|                       |                       |                       |                    | mate-notification-daemon     |
+|                       |                       |                       |                    | mate-panel                   |
+|                       |                       |                       |                    | mate-polkit                  |
+|                       |                       |                       |                    | mate-power-manager           |
+|                       |                       |                       |                    | mate-screensaver             |
+|                       |                       |                       |                    | mate-sensors-applet          |
+|                       |                       |                       |                    | mate-session-manager         |
+|                       |                       |                       |                    | mate-settings-daemon         |
+|                       |                       |                       |                    | mate-system-monitor          |
+|                       |                       |                       |                    | mate-terminal                |
+|                       |                       |                       |                    | mate-user-share              |
+|                       |                       |                       |                    | mate-utils                   |
+|                       |                       |                       |                    | meld                         |
+|                       |                       |                       |                    | metacity                     |
+|                       |                       |                       |                    | modem-manager-gui            |
+|                       |                       |                       |                    | modrinth-app                 |
+|                       |                       |                       |                    | moserial                     |
+|                       |                       |                       |                    | mousetweaks                  |
+|                       |                       |                       |                    | mozo                         |
+|                       |                       |                       |                    | mtpaint                      |
+|                       |                       |                       |                    | mtr-gtk                      |
+|                       |                       |                       |                    | muffin                       |
+|                       |                       |                       |                    | mugshot                      |
+|                       |                       |                       |                    | mypaint                      |
+|                       |                       |                       |                    | mysql-workbench              |
+|                       |                       |                       |                    | neko                         |
+|                       |                       |                       |                    | nemo                         |
+|                       |                       |                       |                    | nemo-audio-tab               |
+|                       |                       |                       |                    | nemo-compare                 |
+|                       |                       |                       |                    | nemo-emblems                 |
+|                       |                       |                       |                    | nemo-image-converter         |
+|                       |                       |                       |                    | nemo-media-columns           |
+|                       |                       |                       |                    | nemo-pastebin                |
+|                       |                       |                       |                    | nemo-python                  |
+|                       |                       |                       |                    | nemo-repairer                |
+|                       |                       |                       |                    | nemo-share                   |
+|                       |                       |                       |                    | nemo-terminal                |
+|                       |                       |                       |                    | netsurf                      |
+|                       |                       |                       |                    | network-manager-sstp         |
+|                       |                       |                       |                    | networkmanager-openconnect   |
+|                       |                       |                       |                    | networkmanager-pptp          |
+|                       |                       |                       |                    | networkmanager-vpnc          |
+|                       |                       |                       |                    | notes-up                     |
+|                       |                       |                       |                    | notification-daemon          |
+|                       |                       |                       |                    | notify-osd                   |
+|                       |                       |                       |                    | nvidia-settings              |
+|                       |                       |                       |                    | nwg-bar                      |
+|                       |                       |                       |                    | nwg-clipman                  |
+|                       |                       |                       |                    | nwg-displays                 |
+|                       |                       |                       |                    | nwg-dock                     |
+|                       |                       |                       |                    | nwg-dock-hyprland            |
+|                       |                       |                       |                    | nwg-drawer                   |
+|                       |                       |                       |                    | nwg-hello                    |
+|                       |                       |                       |                    | nwg-icon-picker              |
+|                       |                       |                       |                    | nwg-look                     |
+|                       |                       |                       |                    | nwg-menu                     |
+|                       |                       |                       |                    | nwg-panel                    |
+|                       |                       |                       |                    | nwg-readme-browser           |
+|                       |                       |                       |                    | ocrfeeder                    |
+|                       |                       |                       |                    | oculante                     |
+|                       |                       |                       |                    | office-runner                |
+|                       |                       |                       |                    | onboard                      |
+|                       |                       |                       |                    | opendeck                     |
+|                       |                       |                       |                    | orbiton-gtk3                 |
+|                       |                       |                       |                    | orca                         |
+|                       |                       |                       |                    | osm-gps-map                  |
+|                       |                       |                       |                    | packeth                      |
+|                       |                       |                       |                    | pan                          |
+|                       |                       |                       |                    | pantheon-calendar            |
+|                       |                       |                       |                    | pantheon-code                |
+|                       |                       |                       |                    | pantheon-files               |
+|                       |                       |                       |                    | pantheon-mail                |
+|                       |                       |                       |                    | pantheon-photos              |
+|                       |                       |                       |                    | paperwork                    |
+|                       |                       |                       |                    | paprefs                      |
+|                       |                       |                       |                    | parcellite                   |
+|                       |                       |                       |                    | pasystray                    |
+|                       |                       |                       |                    | pcmanfm                      |
+|                       |                       |                       |                    | pdfarranger                  |
+|                       |                       |                       |                    | pdfpc                        |
+|                       |                       |                       |                    | pdfslicer                    |
+|                       |                       |                       |                    | pdftricks                    |
+|                       |                       |                       |                    | peek                         |
+|                       |                       |                       |                    | peerbanhelper                |
+|                       |                       |                       |                    | perl-gtk3                    |
+|                       |                       |                       |                    | phosh                        |
+|                       |                       |                       |                    | piper                        |
+|                       |                       |                       |                    | pitivi                       |
+|                       |                       |                       |                    | plank                        |
+|                       |                       |                       |                    | planner                      |
+|                       |                       |                       |                    | playitslowly                 |
+|                       |                       |                       |                    | plezy                        |
+|                       |                       |                       |                    | pluma                        |
+|                       |                       |                       |                    | pluma-plugins                |
+|                       |                       |                       |                    | poedit                       |
+|                       |                       |                       |                    | polkit-gnome                 |
+|                       |                       |                       |                    | pqiv                         |
+|                       |                       |                       |                    | praat                        |
+|                       |                       |                       |                    | pragha                       |
+|                       |                       |                       |                    | profanity-gtk                |
+|                       |                       |                       |                    | prusa-slicer                 |
+|                       |                       |                       |                    | psensor                      |
+|                       |                       |                       |                    | pulseaudio-equalizer-ladspa  |
+|                       |                       |                       |                    | putty                        |
+|                       |                       |                       |                    | puzzles                      |
+|                       |                       |                       |                    | python-caja                  |
+|                       |                       |                       |                    | python-pympress              |
+|                       |                       |                       |                    | python-pystray               |
+|                       |                       |                       |                    | python-xapp                  |
+|                       |                       |                       |                    | qalculate-gtk                |
+|                       |                       |                       |                    | qemu-ui-gtk                  |
+|                       |                       |                       |                    | qreator                      |
+|                       |                       |                       |                    | quodlibet                    |
+|                       |                       |                       |                    | racket                       |
+|                       |                       |                       |                    | radicle-desktop              |
+|                       |                       |                       |                    | rawtherapee                  |
+|                       |                       |                       |                    | readest                      |
+|                       |                       |                       |                    | rednotebook                  |
+|                       |                       |                       |                    | remmina                      |
+|                       |                       |                       |                    | retro-gtk                    |
+|                       |                       |                       |                    | rfdump                       |
+|                       |                       |                       |                    | rhythmbox                    |
+|                       |                       |                       |                    | rocqide                      |
+|                       |                       |                       |                    | rqbit-desktop                |
+|                       |                       |                       |                    | rustdesk                     |
+|                       |                       |                       |                    | sakura                       |
+|                       |                       |                       |                    | scim                         |
+|                       |                       |                       |                    | scite                        |
+|                       |                       |                       |                    | screen-message               |
+|                       |                       |                       |                    | screenkey                    |
+|                       |                       |                       |                    | scummvm                      |
+|                       |                       |                       |                    | seahorse                     |
+|                       |                       |                       |                    | sensors-applet               |
+|                       |                       |                       |                    | signal-desktop               |
+|                       |                       |                       |                    | simple-ccsm                  |
+|                       |                       |                       |                    | snes9x-gtk                   |
+|                       |                       |                       |                    | snixembed                    |
+|                       |                       |                       |                    | solaar                       |
+|                       |                       |                       |                    | sound-juicer                 |
+|                       |                       |                       |                    | soundconverter               |
+|                       |                       |                       |                    | spice-gtk                    |
+|                       |                       |                       |                    | spice-up                     |
+|                       |                       |                       |                    | spice-vdagent                |
+|                       |                       |                       |                    | spotify-launcher             |
+|                       |                       |                       |                    | squeekboard                  |
+|                       |                       |                       |                    | stardict                     |
+|                       |                       |                       |                    | steadyflow                   |
+|                       |                       |                       |                    | stevia                       |
+|                       |                       |                       |                    | sticky                       |
+|                       |                       |                       |                    | stlink                       |
+|                       |                       |                       |                    | sugar                        |
+|                       |                       |                       |                    | sugar-activity-browse        |
+|                       |                       |                       |                    | sugar-activity-calculate     |
+|                       |                       |                       |                    | sugar-activity-chat          |
+|                       |                       |                       |                    | sugar-activity-clock         |
+|                       |                       |                       |                    | sugar-activity-imageviewer   |
+|                       |                       |                       |                    | sugar-activity-jukebox       |
+|                       |                       |                       |                    | sugar-activity-log           |
+|                       |                       |                       |                    | sugar-activity-paint         |
+|                       |                       |                       |                    | sugar-activity-pippy         |
+|                       |                       |                       |                    | sugar-activity-read          |
+|                       |                       |                       |                    | sugar-activity-record        |
+|                       |                       |                       |                    | sugar-activity-terminal      |
+|                       |                       |                       |                    | sugar-activity-turtleart     |
+|                       |                       |                       |                    | sugar-activity-write         |
+|                       |                       |                       |                    | sugar-runner                 |
+|                       |                       |                       |                    | sugar-toolkit-gtk3           |
+|                       |                       |                       |                    | suil                         |
+|                       |                       |                       |                    | superlight                   |
+|                       |                       |                       |                    | swappy                       |
+|                       |                       |                       |                    | synfigstudio                 |
+|                       |                       |                       |                    | system-config-printer        |
+|                       |                       |                       |                    | systemd-ui                   |
+|                       |                       |                       |                    | taffybar                     |
+|                       |                       |                       |                    | tali                         |
+|                       |                       |                       |                    | tenacity                     |
+|                       |                       |                       |                    | thingy                       |
+|                       |                       |                       |                    | thunderbird                  |
+|                       |                       |                       |                    | timeshift                    |
+|                       |                       |                       |                    | timezonemap                  |
+|                       |                       |                       |                    | tint2                        |
+|                       |                       |                       |                    | tlpui                        |
+|                       |                       |                       |                    | totem                        |
+|                       |                       |                       |                    | touchegg                     |
+|                       |                       |                       |                    | transmageddon                |
+|                       |                       |                       |                    | transmission-remote-gtk      |
+|                       |                       |                       |                    | treesheets                   |
+|                       |                       |                       |                    | typobuster                   |
+|                       |                       |                       |                    | udiskie                      |
+|                       |                       |                       |                    | uget                         |
+|                       |                       |                       |                    | unfold                       |
+|                       |                       |                       |                    | usbview                      |
+|                       |                       |                       |                    | variety                      |
+|                       |                       |                       |                    | vice                         |
+|                       |                       |                       |                    | viewnior                     |
+|                       |                       |                       |                    | viking                       |
+|                       |                       |                       |                    | vimiv                        |
+|                       |                       |                       |                    | virtualbox-guest-utils       |
+|                       |                       |                       |                    | vlc-plugin-notify            |
+|                       |                       |                       |                    | volumeicon                   |
+|                       |                       |                       |                    | vte3                         |
+|                       |                       |                       |                    | vte3-utils                   |
+|                       |                       |                       |                    | warpinator                   |
+|                       |                       |                       |                    | waybar                       |
+|                       |                       |                       |                    | waydroid                     |
+|                       |                       |                       |                    | wcm                          |
+|                       |                       |                       |                    | wdisplays                    |
+|                       |                       |                       |                    | webapp-manager               |
+|                       |                       |                       |                    | webkit2gtk-4.1               |
+|                       |                       |                       |                    | wofi                         |
+|                       |                       |                       |                    | workrave                     |
+|                       |                       |                       |                    | wxwidgets-gtk3               |
+|                       |                       |                       |                    | xapp                         |
+|                       |                       |                       |                    | xarchiver                    |
+|                       |                       |                       |                    | xbuild                       |
+|                       |                       |                       |                    | xdg-desktop-portal-gtk       |
+|                       |                       |                       |                    | xdg-desktop-portal-xapp      |
+|                       |                       |                       |                    | xdg-user-dirs-gtk            |
+|                       |                       |                       |                    | xdot                         |
+|                       |                       |                       |                    | xed                          |
+|                       |                       |                       |                    | xenity                       |
+|                       |                       |                       |                    | xepub                        |
+|                       |                       |                       |                    | xfburn                       |
+|                       |                       |                       |                    | xfce4-docklike-plugin        |
+|                       |                       |                       |                    | xfce4-whiskermenu-plugin     |
+|                       |                       |                       |                    | xournalpp                    |
+|                       |                       |                       |                    | xpad                         |
+|                       |                       |                       |                    | xpra                         |
+|                       |                       |                       |                    | xreader                      |
+|                       |                       |                       |                    | xscreensaver                 |
+|                       |                       |                       |                    | xsensors                     |
+|                       |                       |                       |                    | xviewer                      |
+|                       |                       |                       |                    | xviewer-plugins              |
+|                       |                       |                       |                    | yaak                         |
+|                       |                       |                       |                    | yad                          |
+|                       |                       |                       |                    | zeitgeist                    |
+|                       |                       |                       |                    | zeitgeist-explorer           |
+|                       |                       |                       |                    | zenmap                       |
+|                       |                       |                       |                    | zim                          |
+|                       |                       |                       |                    | zotero                       |
+|                       |                       |                       |                    | alsa-tools                   |
+|                       |                       |                       |                    | baresip                      |
+|                       |                       |                       |                    | distcc                       |
+|                       |                       |                       |                    | freeverb3                    |
+|                       |                       |                       |                    | gammastep                    |
+|                       |                       |                       |                    | ghostscript                  |
+|                       |                       |                       |                    | gpsd                         |
+|                       |                       |                       |                    | intel-oneapi-toolkit         |
+|                       |                       |                       |                    | jdk-openjdk                  |
+|                       |                       |                       |                    | jdk11-openjdk                |
+|                       |                       |                       |                    | jdk17-openjdk                |
+|                       |                       |                       |                    | jdk21-openjdk                |
+|                       |                       |                       |                    | jdk25-openjdk                |
+|                       |                       |                       |                    | jre-openjdk                  |
+|                       |                       |                       |                    | jre11-openjdk                |
+|                       |                       |                       |                    | jre17-openjdk                |
+|                       |                       |                       |                    | jre21-openjdk                |
+|                       |                       |                       |                    | jre25-openjdk                |
+|                       |                       |                       |                    | jre8-openjdk                 |
+|                       |                       |                       |                    | kde-gtk-config               |
+|                       |                       |                       |                    | languagetool                 |
+|                       |                       |                       |                    | libcanberra                  |
+|                       |                       |                       |                    | libdecor                     |
+|                       |                       |                       |                    | libreoffice-fresh            |
+|                       |                       |                       |                    | libreoffice-still            |
+|                       |                       |                       |                    | lshw                         |
+|                       |                       |                       |                    | pass                         |
+|                       |                       |                       |                    | pinentry                     |
+|                       |                       |                       |                    | plymouth                     |
+|                       |                       |                       |                    | python-gtkspellcheck         |
+|                       |                       |                       |                    | qt5-base                     |
+|                       |                       |                       |                    | qt6-base                     |
+|                       |                       |                       |                    | redshift                     |
+|                       |                       |                       |                    | sparse                       |
+|                       |                       |                       |                    | stoken                       |
+|                       |                       |                       |                    | unison                       |
+|                       |                       |                       |                    | utox                         |
+|                       |                       |                       |                    | vivaldi                      |
+|                       |                       |                       |                    | wine-staging                 |
+|                       |                       |                       |                    | zbar                         |
+|                       |                       |                       |                    | avahi                        |
+|                       |                       |                       |                    | box2d                        |
+|                       |                       |                       |                    | deluge                       |
+|                       |                       |                       |                    | element                      |
+|                       |                       |                       |                    | elephantdsp-roomreverb       |
+|                       |                       |                       |                    | ettercap                     |
+|                       |                       |                       |                    | fcitx5-gtk                   |
+|                       |                       |                       |                    | freeciv                      |
+|                       |                       |                       |                    | gambas3                      |
+|                       |                       |                       |                    | gnome-themes-extra           |
+|                       |                       |                       |                    | gnuradio                     |
+|                       |                       |                       |                    | gstreamer                    |
+|                       |                       |                       |                    | gwenhywfar                   |
+|                       |                       |                       |                    | harper                       |
+|                       |                       |                       |                    | java-atk-wrapper             |
+|                       |                       |                       |                    | jc303                        |
+|                       |                       |                       |                    | juce                         |
+|                       |                       |                       |                    | kondo                        |
+|                       |                       |                       |                    | lemonade                     |
+|                       |                       |                       |                    | libdbusmenu                  |
+|                       |                       |                       |                    | libgedit-gfls                |
+|                       |                       |                       |                    | libgxps                      |
+|                       |                       |                       |                    | libportal                    |
+|                       |                       |                       |                    | libpulse                     |
+|                       |                       |                       |                    | libscanmem                   |
+|                       |                       |                       |                    | libvlc                       |
+|                       |                       |                       |                    | libxnvctrl                   |
+|                       |                       |                       |                    | materia-gtk-theme            |
+|                       |                       |                       |                    | mtr                          |
+|                       |                       |                       |                    | nmap                         |
+|                       |                       |                       |                    | poppler                      |
+|                       |                       |                       |                    | profanity                    |
+|                       |                       |                       |                    | pulseaudio                   |
+|                       |                       |                       |                    | python-gnuradio              |
+|                       |                       |                       |                    | qemu                         |
+|                       |                       |                       |                    | qt6-doc                      |
+|                       |                       |                       |                    | qt6-xcb-private-headers      |
+|                       |                       |                       |                    | rocq                         |
+|                       |                       |                       |                    | rqbit                        |
+|                       |                       |                       |                    | scanmem                      |
+|                       |                       |                       |                    | snes9x                       |
+|                       |                       |                       |                    | sugar-artwork                |
+|                       |                       |                       |                    | sws                          |
+|                       |                       |                       |                    | vim                          |
+|                       |                       |                       |                    | vlc                          |
+|                       |                       |                       |                    | vlc-cli                      |
+|                       |                       |                       |                    | vlc-gui-ncurses              |
+|                       |                       |                       |                    | vlc-gui-qt                   |
+|                       |                       |                       |                    | vlc-gui-skins2               |
+|                       |                       |                       |                    | vlc-plugin-a52dec            |
+|                       |                       |                       |                    | vlc-plugin-aalib             |
+|                       |                       |                       |                    | vlc-plugin-alsa              |
+|                       |                       |                       |                    | vlc-plugin-aom               |
+|                       |                       |                       |                    | vlc-plugin-archive           |
+|                       |                       |                       |                    | vlc-plugin-aribb24           |
+|                       |                       |                       |                    | vlc-plugin-aribb25           |
+|                       |                       |                       |                    | vlc-plugin-ass               |
+|                       |                       |                       |                    | vlc-plugin-avahi             |
+|                       |                       |                       |                    | vlc-plugin-bluray            |
+|                       |                       |                       |                    | vlc-plugin-caca              |
+|                       |                       |                       |                    | vlc-plugin-cddb              |
+|                       |                       |                       |                    | vlc-plugin-chromecast        |
+|                       |                       |                       |                    | vlc-plugin-dav1d             |
+|                       |                       |                       |                    | vlc-plugin-dbus              |
+|                       |                       |                       |                    | vlc-plugin-dbus-screensaver  |
+|                       |                       |                       |                    | vlc-plugin-dca               |
+|                       |                       |                       |                    | vlc-plugin-dvb               |
+|                       |                       |                       |                    | vlc-plugin-dvd               |
+|                       |                       |                       |                    | vlc-plugin-faad2             |
+|                       |                       |                       |                    | vlc-plugin-ffmpeg            |
+|                       |                       |                       |                    | vlc-plugin-firewire          |
+|                       |                       |                       |                    | vlc-plugin-flac              |
+|                       |                       |                       |                    | vlc-plugin-fluidsynth        |
+|                       |                       |                       |                    | vlc-plugin-freetype          |
+|                       |                       |                       |                    | vlc-plugin-gme               |
+|                       |                       |                       |                    | vlc-plugin-gnutls            |
+|                       |                       |                       |                    | vlc-plugin-gstreamer         |
+|                       |                       |                       |                    | vlc-plugin-inflate           |
+|                       |                       |                       |                    | vlc-plugin-jack              |
+|                       |                       |                       |                    | vlc-plugin-journal           |
+|                       |                       |                       |                    | vlc-plugin-jpeg              |
+|                       |                       |                       |                    | vlc-plugin-kate              |
+|                       |                       |                       |                    | vlc-plugin-libsecret         |
+|                       |                       |                       |                    | vlc-plugin-lirc              |
+|                       |                       |                       |                    | vlc-plugin-live555           |
+|                       |                       |                       |                    | vlc-plugin-lua               |
+|                       |                       |                       |                    | vlc-plugin-mad               |
+|                       |                       |                       |                    | vlc-plugin-matroska          |
+|                       |                       |                       |                    | vlc-plugin-mdns              |
+|                       |                       |                       |                    | vlc-plugin-modplug           |
+|                       |                       |                       |                    | vlc-plugin-mpeg2             |
+|                       |                       |                       |                    | vlc-plugin-mpg123            |
+|                       |                       |                       |                    | vlc-plugin-mtp               |
+|                       |                       |                       |                    | vlc-plugin-musepack          |
+|                       |                       |                       |                    | vlc-plugin-nfs               |
+|                       |                       |                       |                    | vlc-plugin-ogg               |
+|                       |                       |                       |                    | vlc-plugin-opus              |
+|                       |                       |                       |                    | vlc-plugin-png               |
+|                       |                       |                       |                    | vlc-plugin-pulse             |
+|                       |                       |                       |                    | vlc-plugin-qsv               |
+|                       |                       |                       |                    | vlc-plugin-samplerate        |
+|                       |                       |                       |                    | vlc-plugin-sdl               |
+|                       |                       |                       |                    | vlc-plugin-sftp              |
+|                       |                       |                       |                    | vlc-plugin-shout             |
+|                       |                       |                       |                    | vlc-plugin-smb               |
+|                       |                       |                       |                    | vlc-plugin-soxr              |
+|                       |                       |                       |                    | vlc-plugin-speex             |
+|                       |                       |                       |                    | vlc-plugin-srt               |
+|                       |                       |                       |                    | vlc-plugin-svg               |
+|                       |                       |                       |                    | vlc-plugin-tag               |
+|                       |                       |                       |                    | vlc-plugin-theora            |
+|                       |                       |                       |                    | vlc-plugin-twolame           |
+|                       |                       |                       |                    | vlc-plugin-udev              |
+|                       |                       |                       |                    | vlc-plugin-upnp              |
+|                       |                       |                       |                    | vlc-plugin-vorbis            |
+|                       |                       |                       |                    | vlc-plugin-vpx               |
+|                       |                       |                       |                    | vlc-plugin-x264              |
+|                       |                       |                       |                    | vlc-plugin-x265              |
+|                       |                       |                       |                    | vlc-plugin-xml               |
+|                       |                       |                       |                    | vlc-plugin-zvbi              |
+|                       |                       |                       |                    | vlc-plugins-all              |
+|                       |                       |                       |                    | vlc-plugins-base             |
+|                       |                       |                       |                    | vlc-plugins-extra            |
+|                       |                       |                       |                    | vlc-plugins-video-output     |
+|                       |                       |                       |                    | vlc-plugins-visualization    |
+|                       |                       |                       |                    | cjs                          |
+|                       |                       |                       |                    | gjs                          |
+|                       |                       |                       |                    | gtk-doc                      |
+|                       |                       |                       |                    | meson                        |
+|                       |                       |                       |                    | python-kivy                  |
+|                       |                       |                       |                    | python-twisted               |
+|                       |                       |                       |                    | qtile                        |
 
-| Dependencies      | Make Dependencies   | Optional Dependencies | Check Dependencies  | Required By  | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| Architecture      |                     |                       |                     |              |
-| Repository        |                     |                       |                     |              |
-| Upstream          |                     |                       |                     |              |
-| License(s)        |                     |                       |                     |              |
-| Maintainers       |                     |                       |                     |              |
-| Package Size      |                     |                       |                     |              |
-| Installed Size    |                     |                       |                     |              |
-| Last Build        |                     |                       |                     |              |
-| Signature Date    |                     |                       |                     |              |
-| Last Updated      |                     |                       |                     |              |
 
 # Actions
 [Report](https://github.com/radova-packs/tracker/issues)
